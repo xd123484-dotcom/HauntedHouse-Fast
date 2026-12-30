@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "sounds",
+			"path": "../../sounds"
+		},
+		{
+			"name": "HauntedHouse",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HauntedHouse"
+	}
+}
